@@ -65,7 +65,7 @@ body {
   background: #fff;
   border-radius: 8px;
   box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
-  overflow: hidden;
+  overflow: visible;
 }
 
 .score-canvas__layer {
@@ -87,31 +87,64 @@ body {
 .score-canvas__measures {
   position: absolute;
   inset: 0;
-  display: flex;
   pointer-events: auto;
   z-index: 1;
 }
 
 .score-canvas__ghost {
   position: absolute;
-  width: 11px;
-  height: 9px;
-  border-radius: 50%;
-  background: #1a3a5c;
-  opacity: 0.55;
   pointer-events: none;
   transform: translate(-50%, -50%);
   z-index: 2;
+  color: #1a3a5c;
+}
+
+.score-canvas__ghost-inner {
+  position: relative;
+  overflow: visible;
+}
+
+.score-canvas__ghost-ledger {
+  position: absolute;
+  left: 4px;
+  width: 32px;
+  height: 2px;
+  background: currentColor;
+  border-radius: 1px;
+  opacity: 0.55;
+  z-index: 0;
+}
+
+.score-canvas__ghost-note {
+  position: absolute;
+  left: 20px;
+  top: 20px;
+  width: 20px;
+  height: 50px;
+  transform: translate(-50%, -50%);
+  overflow: visible;
+  opacity: 0.55;
+  z-index: 1;
+}
+
+.score-canvas__ghost-rest {
+  position: absolute;
+  left: 20px;
+  top: 20px;
+  width: 22px;
+  height: 44px;
+  transform: translate(-50%, -50%);
+  overflow: visible;
+  opacity: 0.55;
+  z-index: 1;
 }
 
 .measure-view {
-  flex: 1;
   min-height: 220px;
   padding: 0;
   margin: 0;
   border: none;
   background: transparent;
-  /* cursor: pointer; */
   border-radius: 0;
 }
 

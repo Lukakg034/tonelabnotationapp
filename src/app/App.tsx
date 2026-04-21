@@ -58,6 +58,7 @@ export default function App() {
         cursor={state.cursor}
         ghostNote={state.ghostNote}
         setGhostNote={setGhostNote}
+        selectedDuration={state.tool.duration}
         isRest={state.tool.isRest}
         onMeasureClick={clickMeasure}
       />

@@ -1,6 +1,9 @@
+import type { CSSProperties } from 'react'
+
 type Props = {
   label: string
   selected: boolean
+  style?: CSSProperties
   onPointerDown: (clientY: number) => void
   onPointerMove?: (clientX: number, clientY: number) => void
   onKeyboardActivate: () => void
@@ -9,6 +12,7 @@ type Props = {
 export function MeasureView({
   label,
   selected,
+  style,
   onPointerDown,
   onPointerMove,
   onKeyboardActivate,
@@ -17,6 +21,7 @@ export function MeasureView({
     <button
       type="button"
       className={`measure-view${selected ? ' measure-view--selected' : ''}`}
+      style={style}
       aria-label={label}
       aria-pressed={selected}
       onPointerMove={(e) => {

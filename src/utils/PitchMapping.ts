@@ -76,6 +76,18 @@ export const TREBLE_METRICS: StaffMetrics = {
   topPitchIndex: 4,
 }
 
+/** B4 (third line from bottom in treble) in `TREBLE_PITCHES` (top-to-bottom order). */
+export const TREBLE_MIDDLE_LINE_PITCH_INDEX = 8
+
+/**
+ * Ghost preview stem: stem down on middle line and above (B4+), stem up below middle line.
+ */
+export function getTrebleGhostStemDown(pitch: string): boolean {
+  const i = (TREBLE_PITCHES as readonly string[]).indexOf(pitch)
+  if (i === -1) return true
+  return i <= TREBLE_MIDDLE_LINE_PITCH_INDEX
+}
+
 export function clientYToSvgY(clientY: number, svg: SVGSVGElement): number {
   const rect = svg.getBoundingClientRect()
   const viewBox = svg.viewBox.baseVal
