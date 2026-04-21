@@ -2,7 +2,7 @@ import { useCallback, useReducer, useRef, useEffect } from 'react'
 import type { AppAction } from './actions'
 import { applyMoveCursor, applySelectMeasure } from './cursorReducer'
 import type { GhostNote, ScoreAppState } from './initialScore'
-import { getInitialAppState } from './initialScore'
+import { DEFAULT_TOOL, getInitialAppState } from './initialScore'
 import {
   getPitchFromY,
   mapClientYToPitch,
@@ -11,6 +11,8 @@ import {
   trebleMiddleSvgY,
 } from '../utils/PitchMapping'
 import { applyDeleteNote, applyInsertNote, noteFromInsert } from './scoreReducer'
+import { createEmptyScore } from './scoreModel'
+import { initialCursor } from './cursorModel'
 import type { DurationValue } from '../types/musicTypes'
 
 export type { GhostNote, ScoreAppState, ToolSelection } from './initialScore'
@@ -55,6 +57,13 @@ function reducer(state: ScoreAppState, action: AppAction): ScoreAppState {
       const cursor = applyMoveCursor(state.score, state.cursor, action.direction)
       return { ...state, cursor }
     }
+    case 'RESET_SCORE':
+      return {
+        score: createEmptyScore(),
+        cursor: initialCursor(),
+        tool: { ...DEFAULT_TOOL },
+        ghostNote: null,
+      }
   }
 }
 
@@ -123,6 +132,10 @@ export function useScoreStore() {
     dispatch({ type: 'MOVE_CURSOR', direction })
   }, [])
 
+  const resetScore = useCallback(() => {
+    dispatch({ type: 'RESET_SCORE' })
+  }, [])
+
   return {
     state,
     selectTool,
@@ -131,5 +144,6 @@ export function useScoreStore() {
     clickMeasure,
     deleteNote,
     moveCursor,
+    resetScore,
   }
 }

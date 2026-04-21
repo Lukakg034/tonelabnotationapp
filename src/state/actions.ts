@@ -10,3 +10,4 @@ export type AppAction =
   | { type: 'SELECT_TOOL'; duration: DurationValue; isRest: boolean }
   | { type: 'SET_REST_TOGGLE'; isRest: boolean }
   | { type: 'SET_GHOST_NOTE'; payload: GhostNote | null }
+  | { type: 'RESET_SCORE' }
