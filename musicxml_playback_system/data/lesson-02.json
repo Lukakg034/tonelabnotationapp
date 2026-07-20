@@ -1,0 +1,209 @@
+{
+  "courseTitle": "Modern Harmony Essentials",
+  "number": "Lesson 02",
+  "title": "Blues Progression and Turnarounds",
+  "subtitle": "Map functional dominant movement and hear turnaround options in context.",
+  "duration": "28 min",
+  "difficulty": "Beginner",
+  "tags": ["turnaround", "voice leading", "dominant function"],
+  "blocks": [
+    {
+      "type": "text",
+      "title": "Functional Movement in 12 Bars",
+      "paragraphs": [
+        "A classic 12-bar blues uses dominant color on multiple scale degrees, but each move still has a directional pull.",
+        "In this lesson, you will compare a basic turnaround with a chromatic option and train your ear for resolution strength."
+      ],
+      "bullets": [
+        "Track bar numbers out loud.",
+        "Listen for bass descent in bars 9-12.",
+        "Keep comping simple while analyzing movement."
+      ]
+    },
+    {
+      "type": "notation",
+      "src": "./assets/lessons/lesson-02/images/blues-turnaround-example.svg",
+      "alt": "Notated turnaround example with descending motion",
+      "caption": "Turnaround shape emphasizing dominant resolution."
+    },
+    {
+      "type": "callout",
+      "calloutType": "Tip",
+      "icon": "./assets/icons/callout/tip.svg",
+      "text": "Use shell voicings first, then add extensions only after timing feels stable."
+    },
+    {
+      "type": "tabs",
+      "title": "Turnaround Strategies",
+      "tabs": [
+        {
+          "label": "Theory",
+          "content": [
+            "Turnarounds increase tension near the end of the form and direct the ear back to bar one.",
+            "Dominant substitutions can change color without changing structural function."
+          ]
+        },
+        {
+          "label": "Analysis",
+          "content": [
+            "Compare bass motion in version A and B; note where chromatic descent strengthens cadence.",
+            "Listen for guide tones resolving by semitone between adjacent dominants."
+          ]
+        },
+        {
+          "label": "Practice",
+          "content": [
+            "Alternate two turnaround options for four choruses each at the same tempo.",
+            "Keep right-hand rhythm identical so your ear compares harmony only."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "accordion",
+      "title": "Interpretation Layers",
+      "items": [
+        {
+          "label": "Common Mistakes",
+          "content": [
+            "Switching turnaround voicings without locking rhythm first leads to unstable time.",
+            "Overusing chromatic bass movement can blur phrase endings."
+          ]
+        },
+        {
+          "label": "Ear Training Focus",
+          "content": [
+            "Sing roots while playing shell voicings and record one chorus.",
+            "Then compare whether your sung line predicts each harmonic move before it happens."
+          ]
+        },
+        {
+          "label": "Performance Tip",
+          "content": [
+            "In ensemble contexts, choose the simpler turnaround when bass movement is already busy.",
+            "Clarity in time and phrase shape usually translates better than harmonic density."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "audio",
+      "title": "Audio A - Basic Turnaround",
+      "url": "./assets/lessons/lesson-02/audio/turnaround-basic.mp3"
+    },
+    {
+      "type": "audio",
+      "title": "Audio B - Chromatic Turnaround",
+      "url": "./assets/lessons/lesson-02/audio/turnaround-chromatic.mp3"
+    },
+    {
+      "type": "image",
+      "src": "./assets/lessons/lesson-02/images/circle-of-fifths-deluxe-4.svg",
+      "alt": "Circle of fifths diagram used for harmonic relationships",
+      "caption": "Dominant movement can be visualized with circle motion."
+    },
+    {
+      "type": "musicxml",
+      "title": "Turnaround Voice-Leading Study",
+      "description": "Planning-phase schema block for score rendering and playback testing in later phase.",
+      "file": "./assets/musicxml/musicxml-test-file/Clocks2.musicxml",
+      "fallbackImage": "./assets/lessons/lesson-02/images/blues-turnaround-example.svg",
+      "fallbackAlt": "Fallback notation preview for turnaround voice-leading study",
+      "fallbackCaption": "Fallback static notation preview for unsupported devices.",
+      "runtime": {
+        "renderer": "osmd",
+        "audioEngine": "tonejs",
+        "status": "active"
+      }
+    },
+    {
+      "type": "video",
+      "title": "Walkthrough - Comping Through the Turnaround",
+      "caption": "Observe left-hand rhythm consistency and right-hand guide tones.",
+      "url": "./assets/lessons/lesson-02/video/turnaround-walkthrough.mp4",
+      "poster": "./assets/lessons/lesson-02/video/turnaround-walkthrough-poster.jpg"
+    },
+    {
+      "type": "divider"
+    },
+    {
+      "type": "text",
+      "title": "Practice Assignment",
+      "paragraphs": [
+        "Alternate Turnaround A and Turnaround B for four choruses each, then evaluate which version produces clearer phrase endings."
+      ],
+      "steps": [
+        "Set metronome to 76 BPM.",
+        "Play one chorus with roots only.",
+        "Play two choruses with shell voicings.",
+        "Record one final chorus with dynamic contrast."
+      ]
+    },
+    {
+      "type": "notation",
+      "src": "./assets/lessons/lesson-02/images/blues-turnaround-example.svg",
+      "alt": "Notated turnaround example with descending motion",
+      "caption": "Turnaround shape emphasizing dominant resolution."
+    },
+    {
+      "type": "audio",
+      "title": "Audio A - Basic Turnaround",
+      "url": "./assets/lessons/lesson-02/audio/turnaround-basic.mp3"
+    },
+    {
+      "type": "musicxml",
+      "title": "Turnaround Voice-Leading Study",
+      "description": "Planning-phase schema block for score rendering and playback testing in later phase.",
+      "file": "./assets/musicxml/musicxml-test-file/1233.musicxml",
+      "fallbackImage": "./assets/lessons/lesson-02/images/blues-turnaround-example.svg",
+      "fallbackAlt": "Fallback notation preview for turnaround voice-leading study",
+      "fallbackCaption": "Fallback static notation preview for unsupported devices.",
+      "runtime": {
+        "renderer": "osmd",
+        "audioEngine": "tonejs",
+        "status": "active"
+      }
+    },
+    {
+      "type": "tabs",
+      "title": "Turnaround Strategies",
+      "tabs": [
+        {
+          "label": "Theory",
+          "content": [
+            "Turnarounds increase tension near the end of the form and direct the ear back to bar one.",
+            "Dominant substitutions can change color without changing structural function."
+          ]
+        },
+        {
+          "label": "Analysis",
+          "content": [
+            "Compare bass motion in version A and B; note where chromatic descent strengthens cadence.",
+            "Listen for guide tones resolving by semitone between adjacent dominants.",
+            {
+              "type": "video",
+              "title": "Walkthrough - Comping Through the Turnaround",
+              "caption": "Observe left-hand rhythm consistency and right-hand guide tones.",
+              "url": "./assets/lessons/lesson-02/video/turnaround-walkthrough.mp4",
+              "poster": "./assets/lessons/lesson-02/video/turnaround-walkthrough-poster.jpg"
+            },
+            {
+              "type": "musicxml",
+              "title": "Turnaround Voice-Leading Study",
+              "description": "Planning-phase schema block for score rendering and playback testing in later phase.",
+              "file": "./assets/musicxml/musicxml-test-file/1233.musicxml",
+              "fallbackImage": "./assets/lessons/lesson-02/images/blues-turnaround-example.svg",
+              "fallbackAlt": "Fallback notation preview for turnaround voice-leading study",
+              "fallbackCaption": "Fallback static notation preview for unsupported devices.",
+              "runtime": {
+                "renderer": "osmd",
+                "audioEngine": "tonejs",
+                "status": "active"
+              }
+            }
+          ]
+        }        
+      ]
+    }
+  ]
+}

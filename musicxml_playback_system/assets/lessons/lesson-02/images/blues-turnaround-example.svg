@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Blues Turnaround Example</title>
+  <desc id="desc">Placeholder diagram for turnaround voice leading.</desc>
+  <rect width="1280" height="720" fill="#0b1220" />
+  <text x="640" y="100" text-anchor="middle" fill="#f3f4f6" font-family="Inter, Arial, sans-serif" font-size="44" font-weight="700">
+    Turnaround Voice Leading
+  </text>
+  <g fill="none" stroke-width="6">
+    <path d="M120 300 C 290 220, 370 370, 520 290" stroke="#93c5fd" />
+    <path d="M520 290 C 680 210, 790 380, 950 300" stroke="#fca5a5" />
+    <path d="M950 300 C 1080 240, 1110 340, 1180 280" stroke="#86efac" />
+  </g>
+  <g font-family="Inter, Arial, sans-serif" font-size="30" fill="#cbd5e1" text-anchor="middle">
+    <text x="120" y="345">I7</text>
+    <text x="520" y="335">VI7</text>
+    <text x="950" y="345">II7</text>
+    <text x="1180" y="325">V7</text>
+  </g>
+  <text x="640" y="640" text-anchor="middle" fill="#94a3b8" font-family="Inter, Arial, sans-serif" font-size="26">
+    Local placeholder asset
+  </text>
+</svg>

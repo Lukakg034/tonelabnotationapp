@@ -1,0 +1,28 @@
+{
+  "name": "lessonpage",
+  "version": "1.0.0",
+  "description": "ToneLab lesson content engine — JSON blocks, MusicXML playback, LMS embed API",
+  "type": "module",
+  "exports": {
+    ".": "./scripts/embed/lms-api.js",
+    "./embed": "./scripts/embed/lms-api.js",
+    "./musicxml": "./scripts/musicxml/index.js",
+    "./lesson": "./scripts/lesson/lessonPage.js",
+    "./standalone": "./scripts/lesson/initApp.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "music-education",
+    "musicxml",
+    "lesson",
+    "lms"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "opensheetmusicdisplay": "^1.9.9",
+    "tone": "^15.1.22"
+  }
+}

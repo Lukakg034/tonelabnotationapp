@@ -1,13 +1,8 @@
 import type { GhostNote } from '../../state/initialScore'
 import { getLedgerLines } from '../../music/ledgerUtils'
 import type { DurationValue } from '../../types/musicTypes'
-import {
-  getTrebleGhostStemDown,
-  getYFromPitch,
-  svgYToCssYInLayer,
-  TREBLE_METRICS,
-  TREBLE_PITCHES,
-} from '../../utils/PitchMapping'
+import { getYFromPitch, svgYToCssYInLayer } from '../../utils/PitchMapping'
+import type { StaffMetrics } from '../../utils/PitchMapping'
 
 const INNER_SIZE = 40
 const INNER_CENTER = INNER_SIZE / 2
@@ -27,6 +22,11 @@ type OverlayProps = {
   layerEl: HTMLElement
   duration: DurationValue
   isRest: boolean
+  /** Augmentation dots preview for the next insert (0–2). */
+  ghostDots: number
+  stemDown: boolean
+  metrics: StaffMetrics
+  pitches: readonly string[]
 }
 
 /** Ghost preview: duration-aware note or rest; layer coords match svgYToCssYInLayer. */
@@ -36,10 +36,14 @@ export function GhostNoteOverlay({
   layerEl,
   duration,
   isRest,
+  ghostDots,
+  stemDown,
+  metrics,
+  pitches,
 }: OverlayProps) {
   if (isRest) {
     return (
-      <GhostRestOverlay ghostNote={ghostNote} duration={duration} />
+      <GhostRestOverlay ghostNote={ghostNote} duration={duration} ghostDots={ghostDots} />
     )
   }
 
@@ -49,16 +53,49 @@ export function GhostNoteOverlay({
       svg={svg}
       layerEl={layerEl}
       duration={duration}
+      ghostDots={ghostDots}
+      stemDown={stemDown}
+      metrics={metrics}
+      pitches={pitches}
     />
+  )
+}
+
+function GhostAugmentationDots({
+  count,
+  cx,
+  cy,
+}: {
+  count: number
+  cx: number
+  cy: number
+}) {
+  if (count <= 0) return null
+  const start = cx + 4
+  return (
+    <>
+      {Array.from({ length: count }, (_, i) => (
+        <circle
+          key={i}
+          cx={start + i * 7}
+          cy={cy}
+          r={2.2}
+          fill="currentColor"
+          opacity={0.85}
+        />
+      ))}
+    </>
   )
 }
 
 function GhostRestOverlay({
   ghostNote,
   duration,
+  ghostDots,
 }: {
   ghostNote: GhostNote
   duration: DurationValue
+  ghostDots: number
 }) {
   const vb = { w: 36, h: 44 }
   const body = (() => {
@@ -153,6 +190,7 @@ function GhostRestOverlay({
           aria-hidden
         >
           {body}
+          <GhostAugmentationDots count={ghostDots} cx={vb.w * 0.35} cy={vb.h - 6} />
         </svg>
       </div>
     </div>
@@ -164,25 +202,24 @@ function GhostNoteShape({
   svg,
   layerEl,
   duration,
+  ghostDots,
+  stemDown,
+  metrics,
+  pitches,
 }: {
   ghostNote: GhostNote
   svg: SVGSVGElement
   layerEl: HTMLElement
   duration: DurationValue
+  ghostDots: number
+  stemDown: boolean
+  metrics: StaffMetrics
+  pitches: readonly string[]
 }) {
-  const noteSvgY = getYFromPitch(
-    ghostNote.pitch,
-    TREBLE_METRICS,
-    TREBLE_PITCHES,
-  )
-  const ledgerSvgYs = getLedgerLines(
-    ghostNote.pitch,
-    TREBLE_METRICS,
-    TREBLE_PITCHES,
-  )
+  const noteSvgY = getYFromPitch(ghostNote.pitch, metrics, pitches)
+  const ledgerSvgYs = getLedgerLines(ghostNote.pitch, metrics, pitches)
 
   const noteLayerY = svgYToCssYInLayer(noteSvgY, svg, layerEl)
-  const stemDown = getTrebleGhostStemDown(ghostNote.pitch)
 
   const showStem = duration !== 'w'
   const hollow = duration === 'w' || duration === 'h'
@@ -265,6 +302,7 @@ function GhostNoteShape({
           {stemLine}
           {head}
           {flagEls}
+          <GhostAugmentationDots count={ghostDots} cx={NX + HEAD_RX} cy={NY + HEAD_RY + 10} />
         </svg>
       </div>
     </div>

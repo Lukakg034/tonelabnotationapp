@@ -1,11 +1,18 @@
 import { useEffect, useState } from 'react'
+import { KeySignatureEditorModal } from '../components/Editor/KeySignatureEditorModal'
+import { ClefEditorModal } from '../components/Editor/ClefEditorModal'
 import { LandingPage } from '../components/NewScore/LandingPage'
+import { AddInstrumentModal } from '../components/NewScore/AddInstrumentModal'
 import { NewScoreModal } from '../components/NewScore/NewScoreModal'
 import { ScoreCanvas } from '../components/ScoreCanvas/ScoreCanvas'
 import { Toolbar } from '../components/Toolbar/Toolbar'
+import { keySignatureFromWizard, wizardKeyGuessFromScore } from '../music/keySignatureFromWizard'
 import { setLastCompletedNewScoreDraft } from '../state/newScoreDraft'
+import { parseMusicXmlToScore } from '../musicxml/parseMusicXml'
+import { scoreFromNewScoreDraft } from '../state/scoreModel'
 import { useScoreStore } from '../state/useScoreStore'
 import type { NewScoreDraft } from '../types/newScoreWizard'
+import type { DurationValue } from '../types/musicTypes'
 
 function isEditableTarget(t: EventTarget | null): boolean {
   if (!(t instanceof HTMLElement)) return false
@@ -20,6 +27,10 @@ export default function App() {
   const [phase, setPhase] = useState<AppPhase>('landing')
   const [newScoreOpen, setNewScoreOpen] = useState(false)
   const [newScoreWizardKey, setNewScoreWizardKey] = useState(0)
+  const [addInstrumentOpen, setAddInstrumentOpen] = useState(false)
+  const [addInstrumentKey, setAddInstrumentKey] = useState(0)
+  const [keyModalOpen, setKeyModalOpen] = useState(false)
+  const [clefModalOpen, setClefModalOpen] = useState(false)
 
   const {
     state,
@@ -29,8 +40,30 @@ export default function App() {
     clickMeasure,
     deleteNote,
     moveCursor,
-    resetScore,
+    initScore,
+    applyAccidentalAtCursor,
+    augmentDotAtCursor,
+    setToolVoice,
+    appendInstrumentItems,
+    setScoreKeySignature,
+    setStaffClef,
+    setTimeSignatureFromCursorMeasure,
   } = useScoreStore()
+
+  const activeMeter =
+    state.score.systems[0]?.staves[0]?.measures[state.cursor.measureIndex]
+      ?.timeSignature ?? '4/4'
+
+  const currentStaffClef =
+    state.score.systems[0]?.staves[state.cursor.staffIndex]?.clef ?? 'treble'
+
+  const handleDurationPick = (d: DurationValue) => {
+    if (state.tool.duration === d) {
+      selectTool(null, state.tool.isRest)
+    } else {
+      selectTool(d, state.tool.isRest)
+    }
+  }
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
@@ -59,14 +92,26 @@ export default function App() {
 
   const handleWizardDone = (draft: NewScoreDraft) => {
     setLastCompletedNewScoreDraft(draft)
-    resetScore()
+    initScore(scoreFromNewScoreDraft(draft))
     setNewScoreOpen(false)
     setPhase('editor')
   }
 
   const handleLoadScoreFile = (file: File) => {
     void file
-    window.alert('MusicXML import is not implemented yet.')
+      .text()
+      .then((xml) => {
+        const score = parseMusicXmlToScore(xml)
+        if (!score) {
+          window.alert('Could not read this MusicXML file.')
+          return
+        }
+        initScore(score)
+        setPhase('editor')
+      })
+      .catch(() => {
+        window.alert('Invalid or unsupported MusicXML file.')
+      })
   }
 
   return (
@@ -84,8 +129,25 @@ export default function App() {
           <Toolbar
             selectedDuration={state.tool.duration}
             isRest={state.tool.isRest}
-            onSelectDuration={(d) => selectTool(d, false)}
+            activeMeter={activeMeter}
+            pendingAccidental={state.pendingAccidental}
+            pendingDots={state.pendingDots}
+            toolVoice={state.tool.voice}
+            onSelectDuration={handleDurationPick}
             onToggleRest={setRestToggle}
+            onSetMeter={setTimeSignatureFromCursorMeasure}
+            onAccidental={applyAccidentalAtCursor}
+            onAugmentDot={augmentDotAtCursor}
+            onToolVoice={setToolVoice}
+            onAddInstrument={() => {
+              setAddInstrumentKey((k) => k + 1)
+              setAddInstrumentOpen(true)
+            }}
+            onTuplet={() => undefined}
+            onExportImage={() => undefined}
+            onExportXml={() => undefined}
+            onOpenKey={() => setKeyModalOpen(true)}
+            onOpenClef={() => setClefModalOpen(true)}
           />
           <ScoreCanvas
             score={state.score}
@@ -94,11 +156,12 @@ export default function App() {
             setGhostNote={setGhostNote}
             selectedDuration={state.tool.duration}
             isRest={state.tool.isRest}
+            ghostDots={state.pendingDots}
             onMeasureClick={clickMeasure}
           />
           <p className="hint">
-            Choose duration (and rest if needed), then click on the staff: vertical position sets
-            pitch; the measure column sets where to insert. Arrow keys move the cursor; Backspace or
+            Select a duration (and rest mode if needed), then click the staff to insert. Click the
+            same duration again to clear the input tool. Arrow keys move the cursor; Backspace or
             Delete removes the note before the cursor.
           </p>
         </>
@@ -109,6 +172,36 @@ export default function App() {
         open={newScoreOpen}
         onCancel={() => setNewScoreOpen(false)}
         onDone={handleWizardDone}
+      />
+
+      <AddInstrumentModal
+        key={addInstrumentKey}
+        open={addInstrumentOpen}
+        onCancel={() => setAddInstrumentOpen(false)}
+        onConfirm={(items) => {
+          appendInstrumentItems(items)
+          setAddInstrumentOpen(false)
+        }}
+      />
+
+      <KeySignatureEditorModal
+        open={keyModalOpen}
+        initial={wizardKeyGuessFromScore(state.score.keySignature)}
+        onCancel={() => setKeyModalOpen(false)}
+        onConfirm={(k) => {
+          setScoreKeySignature(keySignatureFromWizard(k))
+          setKeyModalOpen(false)
+        }}
+      />
+
+      <ClefEditorModal
+        open={clefModalOpen}
+        currentClef={currentStaffClef}
+        onCancel={() => setClefModalOpen(false)}
+        onPick={(clef) => {
+          setStaffClef(state.cursor.staffIndex, clef)
+          setClefModalOpen(false)
+        }}
       />
     </div>
   )

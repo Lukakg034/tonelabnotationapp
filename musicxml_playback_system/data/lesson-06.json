@@ -1,0 +1,181 @@
+{
+  "courseTitle": "Harmonija – II razred srednje muzičke škole",
+  "number": "Lekcija 03",
+  "title": "Kvintakordi glavnih stupnjeva i harmonijske funkcije",
+  "subtitle": "Upoznaj toniku, subdominantu i dominantu — tri stubove tonaliteta i načine njihovog spajanja u četveroglasju.",
+  "duration": "30 min",
+  "difficulty": "Početni–srednji",
+  "tags": ["kvintakord", "glavni stupnjevi", "tonika", "subdominanta", "dominanta", "spajanje akorada", "kadenca"],
+  "blocks": [
+    {
+      "type": "text",
+      "title": "Uvod — zašto su glavni stupnjevi važni",
+      "paragraphs": [
+        "Kvintakord [rn:fig=7,5,3] je troglasni akord složen u osnovnom položaju (oznaka [rn:fig=5,3]): temeljna nota, tercu iznad nje i kvintu. To je najstabilniji oblik trozvuka i polazna tačka za razumevanje tonalne harmonije.",
+        "U svakom tonalitetu tri stupnja nose glavne harmonijske funkcije: I. stupanj (tonika), IV. stupanj (subdominanta) i V. stupanj (dominanta). Zajedno čine harmonijski kostur — okvir unutar kog se kreće većina tonalne muzike."
+      ]
+    },
+    {
+      "type": "callout",
+      "calloutType": "Important",
+      "text": "Glavni stupnjevi nisu samo brojevi u ljestvici — oni imaju ulogu u harmonijskom toku. Tonika je mir, subdominanta priprema kretanje, a dominanta stvara napetost koja traži povratak tonici."
+    },
+    {
+      "type": "text",
+      "title": "Osnovno objašnjenje",
+      "paragraphs": [
+        "Pre nego što spajate akorde, potrebno je razumeti kako se kvintakord gradi i kako zvuči u praksi."
+      ],
+      "bullets": [
+        "Kvintakord se gradi po tercama: temelj (I), tercu (III) i kvintu (V) iznad temelja.",
+        "Dur kvintakord ima veliku tercu i čistu kvintu; mol kvintakord ima malu tercu i čistu kvintu.",
+        "U osnovnom položaju bas drži temelj akorda — zato se označava kao [rn:fig=5,3]."
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Tri glavne funkcije u duru i harmonijskom molu",
+      "paragraphs": [
+        "Tonika (I. stupanj) je centar tonaliteta. Njen kvintakord deluje stabilno i mirno — osećaj „kuće“ u kom se muzika vraća.",
+        "Subdominanta (IV. stupanj) pomera harmoniju dalje od tonike. U duru je to dur kvintakord, u harmonijskom molu mol kvintakord. Često se pojavljuje pre dominante, kao most ka jačoj napetosti.",
+        "Dominanta (V. stupanj) nosi najveću napetost među glavnim akordima. U duru i harmonijskom molu gradi se dur kvintakord (povišena VII. stepenica u molu omogućava dur tercu). Dominanta prirodno teži ka tonici.",
+        "U C-duru napišite [rn:fn=T;fig=5,3], [rn:fn=S;fig=5,3] i [rn:fn=D;fig=5,3].",
+        "Kadenca ide iz [rn:fn=S;fig=5,3] ka [rn:fn=D;fig=7,5,3] i završava se na [rn:fn=T;fig=5,3]. Dominantni septakord se često zapisuje kao [rn:fn=D;fig=7,5,3], a alteracije se mogu prikazati kao [rn:fn=DD;fig=#5,b3,n7]."
+      ]
+    },
+    {
+      "type": "tabs",
+      "title": "Pristup glavnim kvintakordima",
+      "tabs": [
+        {
+          "label": "Teorija",
+          "content": [
+            "Harmonijske funkcije označavaju se slovima T (tonika), S (subdominanta) i D (dominanta).",
+            "Kvintna srodnost povezuje toniku i dominantu — njihovi kvintakordi dele dve zajedničke note, što olakšava glatko spajanje.",
+            "Tipična progresija glavnih kvintakorda: T – S – D – T (npr. I – IV – V – I)."
+          ]
+        },
+        {
+          "label": "Postavljanje u glasovima",
+          "content": [
+            "U četveroglasju svaki kvintakord ima četiri note, pa se jedna mora udvostručiti.",
+            "Pravilo: udvostručava se temelj tonike; u ostalim glavnim kvintakordima najčešće se udvostručava temelj ili kvinta, u zavisnosti od konteksta.",
+            "Glasovi moraju ostati u prirodnom registru — izbegavajte prevelike skokove i previše paralelnih kvinti i oktava između susednih akorada."
+          ]
+        },
+        {
+          "label": "Vežba",
+          "content": [
+            "U C-duru napišite [rn:fn=T;fig=5,3], [rn:fn=S;fig=5,3] i [rn:fn=D;fig=5,3].",
+            "Identifikujte koje note tonika i dominantna dele (kvintna srodnost).",
+            "Otpevajte progresiju I – IV – V – I i posmatrajte osećaj stabilnosti, kretanja i napetosti."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Spajanje glavnih kvintakorda",
+      "paragraphs": [
+        "Spajanje (voice leading) je umetnost povezivanja akorada tako da svaki glas teče što prirodnije. Za glavne kvintakorde razlikujemo nekoliko načina spajanja.",
+        "Strogi spoj koristi se između srodnih kvintakorda (npr. tonika i dominantna). Zajedničke note ostaju na istom mestu, a preostali glasovi se kreću stepenicom u smeru najkraćeg puta.",
+        "Slobodni spoj dozvoljava veće slobode u kretanju glasova, ali i dalje poštuje osnovna pravila — bez paralelnih kvinti i oktava, sa što ravnomernijim rasporedom glasova.",
+        "Poluslobodni spoj je međustepen — koristi se kada strogi spoj nije moguć, ali se i dalje teži glatkom kretanju.",
+        "Promena sloga (položaja akorda) znači prelazak iz bliskog u široki slog ili obrnuto, radi boljeg zvuka ili lakšeg spajanja."
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Ključni pojmovi",
+      "bullets": [
+        "Kvintakord (5/3) — trozvuk u osnovnom položaju",
+        "Tonika (T) — I. stupanj, centar tonaliteta",
+        "Subdominanta (S) — IV. stupanj, harmonijsko kretanje od tonike",
+        "Dominanta (D) — V. stupanj, napetost i težnja ka tonici",
+        "Kvintna srodnost — zajedničke note između tonike i dominante",
+        "Strogi, slobodni i poluslobodni spoj — načini povezivanja akorada",
+        "Autentična kadenca — D → T (V → I), najjači osećaj završetka"
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Muzički primeri (opisno)",
+      "paragraphs": [
+        "U C-duru, progresija C dur – F dur – G dur – C dur (I – IV – V – I) jasno pokazuje put od mira, preko subdominantnog pomaka, do dominantne napetosti i povratka kući.",
+        "U A harmonijskom molu, akordi a mol – d mol – E dur – a mol ilustruju isti funkcionalni tok: tonika, subdominanta, dominantna (dur zbog povišene gis), povratak tonici.",
+        "U koralnoj literaturi (npr. Bachovi koralni zapisi) glavni kvintakordi često se spajaju strogo, sa minimalnim kretanjem glasova — poslušajte kako svaki glas „peva“ svoju liniju, a ipak se akordi ne guše."
+      ]
+    },
+    {
+      "type": "accordion",
+      "title": "Dodatne napomene",
+      "items": [
+        {
+          "label": "Tipične greške",
+          "content": [
+            "Paralelne kvinte i oktave između susednih akorada — zabranjene su jer narušavaju nezavisnost glasova.",
+            "Preveliki skokovi u sopranu ili basu — otežavaju glatko spajanje.",
+            "Mešanje funkcija — npr. tretiranje subdominante kao dominante bez razumevanja njenog uloga u progresiji.",
+            {
+              "type": "notation",
+              "src": "./assets/lessons/lesson-02/images/blues-turnaround-example.svg",
+              "alt": "Vizuelni primer notacije za proveru nested rendering-a u accordion panelu",
+              "caption": "Test nested notation element inside accordion."
+            }
+          ]
+        },
+        {
+          "label": "Napomena za pedagoga",
+          "content": [
+            "Pre prelaska na sporedne stupnjeve, učenici treba da stabilno razlikuju T, S i D slušno i pismeno.",
+            "Vežbajte kadencu I – IV – V – I u više tonaliteta pre nego što uvedete složenije spojeve.",
+            {
+              "type": "audio",
+              "title": "Audio primer - test nested element",
+              "url": "./assets/lessons/lesson-02/audio/turnaround-basic.mp3"
+            },
+            {
+              "type": "musicxml",
+              "title": "MusicXML primer - test nested element",
+              "description": "Nested MusicXML block for accordion panel runtime/layout test.",
+              "file": "./assets/musicxml/musicxml-test-file/Clocks2.musicxml",
+              "fallbackImage": "./assets/lessons/lesson-02/images/blues-turnaround-example.svg",
+              "fallbackAlt": "Fallback notation preview for nested accordion MusicXML test",
+              "fallbackCaption": "Fallback static notation preview for nested accordion MusicXML test.",
+              "runtime": {
+                "renderer": "osmd",
+                "audioEngine": "tonejs",
+                "status": "active"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "divider"
+    },
+    {
+      "type": "text",
+      "title": "Rezime",
+      "paragraphs": [
+        "Glavni kvintakordi — tonika, subdominanta i dominanta — čine temelj tonalne harmonije. Svaki ima jasnu funkciju: mir, kretanje i napetost.",
+        "Spajanje ovih akorada zahteva pažnju na kretanje glasova, izbegavanje paralelnih kvinti i oktava, i razumevanje stroge i slobodne veze.",
+        "Kadenca I – IV – V – I je prvi veliki praktični model koji pokazuje kako glavni kvintakordi rade zajedno u celini."
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Zadatak za vežbu",
+      "paragraphs": [
+        "Napišite harmonizaciju kratke kadence u G-duru i u e harmonijskom molu, koristeći isključivo kvintakorde glavnih stupnjeva u osnovnom položaju."
+      ],
+      "steps": [
+        "Odredite kvintakorde na I, IV i V stepenu u zadatom tonalitetu.",
+        "Postavite akorde u četveroglasju sa pravilnim udvostručenjem.",
+        "Spojite akorde tako da izbegnete paralelne kvinte i oktave.",
+        "Otpevajte sopran i poslušajte funkcionalni tok T – S – D – T."
+      ]
+    }
+  ]
+}

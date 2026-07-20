@@ -1,0 +1,138 @@
+{
+  "courseTitle": "Modern Harmony Essentials",
+  "number": "Lesson 01",
+  "title": "Introduction to Blues Harmony",
+  "subtitle": "Understand the 12-bar form, dominant movement, and practical listening cues.",
+  "duration": "25 min",
+  "difficulty": "Beginner",
+  "tags": ["12-bar blues", "dominant chords", "blues scale"],
+  "blocks": [
+    {
+      "type": "text",
+      "title": "Why Blues Harmony Matters",
+      "paragraphs": [
+        "Blues harmony is one of the core foundations of jazz, rock, and modern improvisation. In this lesson, you will hear how a simple harmonic framework can produce a wide variety of colors.",
+        "Focus on the relationship between I7, IV7, and V7 chords, and pay attention to bass movement as the form approaches the turnaround."
+      ],
+      "bullets": [
+        "Keep a steady pulse while listening.",
+        "Count 12 bars out loud once before playing.",
+        "Notice where tension rises and resolves."
+      ]
+    },
+    {
+      "type": "image",
+      "src": "./assets/lessons/lesson-01/images/blues-notes-in-c.svg",
+      "alt": "Diagram showing C blues scale notes on staff and keyboard",
+      "caption": "C blues scale overview used as melodic source material."
+    },
+    {
+      "type": "callout",
+      "calloutType": "Important",
+      "text": "Listen carefully to the bass movement between measures 5 and 8. This is where many students lose the form."
+    },
+    {
+      "type": "tabs",
+      "title": "Approach Variants",
+      "tabs": [
+        {
+          "label": "Theory",
+          "content": [
+            "The blues progression balances repetition and contrast by revisiting I7 while strategically introducing IV7 and V7.",
+            "Think in phrase groups: bars 1-4 establish, 5-8 develop, 9-12 resolve and reset."
+          ]
+        },
+        {
+          "label": "Analysis",
+          "content": [
+            "Track guide tones (3rd and 7th) between each dominant chord to hear smooth voice-leading movement.",
+            "The turnaround at the end of the form creates forward motion into the next chorus."
+          ]
+        },
+        {
+          "label": "Practice",
+          "content": [
+            "Comp one chorus using only root and 7th, then one chorus using 3rd and 7th.",
+            "Record both takes and compare whether harmonic direction stays clear."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "accordion",
+      "title": "Deep Dive Notes",
+      "items": [
+        {
+          "label": "Teacher Notes",
+          "content": [
+            "Students often rush bars 9-12. Count out loud and keep comping sparse in this region.",
+            "Use one rhythmic pattern for a full chorus before introducing syncopation."
+          ]
+        },
+        {
+          "label": "Advanced Theory",
+          "content": [
+            "Treat the blues as dominant-function continuity with local tonicization moments.",
+            "Guide-tone lines between 3rds and 7ths are the fastest route to hearing harmonic direction."
+          ]
+        },
+        {
+          "label": "Listening Checklist",
+          "content": [
+            "Can you hear the IV7 arrival in bars 5-6 without looking at the chart?",
+            "Can you identify when the turnaround starts by ear?"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "notation",
+      "src": "./assets/lessons/lesson-01/images/twelve-bar-blues-progression.svg",
+      "alt": "Sheet-style diagram for a twelve-bar blues progression",
+      "caption": "A visual reference of the 12-bar form with dominant harmony."
+    },
+    {
+      "type": "musicxml",
+      "title": "ii-V-I Guide Tone Etude",
+      "description": "Schema test block for upcoming MusicXML runtime integration.",
+      "file": "./assets/musicxml/musicxml-test-file/Clocks2.musicxml",
+      "fallbackImage": "./assets/lessons/lesson-01/images/twelve-bar-blues-progression.svg",
+      "fallbackAlt": "Fallback notation preview for ii-V-I guide tone etude",
+      "fallbackCaption": "Fallback static notation preview for unsupported devices.",
+      "runtime": {
+        "renderer": "osmd",
+        "audioEngine": "tonejs",
+        "status": "active"
+      }
+    },
+    {
+      "type": "audio",
+      "title": "Listening Example - Slow 12-Bar Groove",
+      "url": "./assets/lessons/lesson-01/audio/listening-example-slow-12-bar-groove.mp3"
+    },
+    {
+      "type": "video",
+      "title": "Demonstration - Blues Comping Basics",
+      "caption": "Watch the right-hand voicing changes and left-hand timing.",
+      "url": "./assets/lessons/lesson-01/video/blues-comping-basics.mp4",
+      "poster": "./assets/lessons/lesson-01/video/blues-comping-basics-poster.jpg"
+    },
+    {
+      "type": "divider"
+    },
+    {
+      "type": "text",
+      "title": "Practice Task",
+      "paragraphs": [
+        "Play through the form in F using shell voicings (3rd and 7th) with your right hand.",
+        "Then repeat while singing the root motion aloud to internalize harmonic direction."
+      ],
+      "steps": [
+        "Set metronome to 70 BPM.",
+        "Play two choruses with block chords.",
+        "Play two choruses with shell voicings only.",
+        "Record your final chorus and check timing consistency."
+      ]
+    }
+  ]
+}

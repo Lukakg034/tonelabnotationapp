@@ -1,8 +1,12 @@
 import {
   LINE_SPACING,
   STAFF_HEIGHT,
+  STAVE_TOP_Y,
   STAFF_TOP_LINE_Y,
+  STAFF_VERTICAL_GAP,
 } from '../music/staffGrid'
+import { staveConstructorY } from '../music/scoreSystemLayout'
+import type { Staff } from '../types/musicTypes'
 
 export type Clef = 'treble' | 'bass'
 
@@ -68,12 +72,39 @@ export const BASS_PITCHES = [
   'E1',
 ] as const
 
-/** Aligns with staffGrid and VexFlow Stave in renderScore. */
+/** Aligns with staffGrid and VexFlow Stave in renderScore (first staff, index 0). */
 export const TREBLE_METRICS: StaffMetrics = {
   topY: STAFF_TOP_LINE_Y,
   lineSpacing: LINE_SPACING,
   lines: 5,
   topPitchIndex: 4,
+}
+
+/** Staff line geometry for staves stacked vertically in the score. */
+export function staffMetricsForIndex(staffIndex: number): StaffMetrics {
+  const delta = staffIndex * STAFF_VERTICAL_GAP
+  return {
+    topY: STAFF_TOP_LINE_Y + delta,
+    lineSpacing: LINE_SPACING,
+    lines: 5,
+    topPitchIndex: 4,
+  }
+}
+
+/** Staff lines for a given staff and measure row (wrapped layout). */
+export function staffMetricsForWrappedStaffRow(
+  staffIndex: number,
+  rowWithinStaff: number,
+  staves: Staff[],
+): StaffMetrics {
+  const staveY = staveConstructorY(staffIndex, rowWithinStaff, staves)
+  const delta = STAFF_TOP_LINE_Y - STAVE_TOP_Y
+  return {
+    topY: staveY + delta,
+    lineSpacing: LINE_SPACING,
+    lines: 5,
+    topPitchIndex: 4,
+  }
 }
 
 /** B4 (third line from bottom in treble) in `TREBLE_PITCHES` (top-to-bottom order). */
@@ -189,4 +220,18 @@ export function getPitchArray(clef: Clef): readonly string[] {
 /** Middle of five-line staff in SVG Y (keyboard fallback). */
 export function trebleMiddleSvgY(): number {
   return STAFF_TOP_LINE_Y + STAFF_HEIGHT / 2
+}
+
+export function middleStaffSvgY(metrics: StaffMetrics): number {
+  return metrics.topY + STAFF_HEIGHT / 2
+}
+
+export function getGhostStemDown(
+  pitch: string,
+  pitches: readonly string[],
+): boolean {
+  const i = pitches.indexOf(pitch)
+  if (i === -1) return true
+  const mid = Math.floor(pitches.length / 2)
+  return i <= mid
 }

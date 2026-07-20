@@ -32,7 +32,19 @@ export interface StaffLayout {
 
 export const MEASURE_WIDTH = 200
 
+/**
+ * Max width of the editor column (see `.app` in `index.css`). Used to pick how
+ * many measure columns fit per system at `MEASURE_WIDTH` each.
+ */
+export const SCORE_CANVAS_MAX_WIDTH = 1200
+
 export const STAVE_X_START = 16
+
+/** Horizontal offset: brace apex sits this many px left of `STAVE_X_START`. */
+export const GRAND_STAFF_BRACKET_X_OFFSET = 20
+
+/** Vertical offset between consecutive `new Stave(..., y, ...)` constructors. */
+export const STAFF_VERTICAL_GAP = 110
 
 export const RENDER_HEIGHT = 220
 

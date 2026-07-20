@@ -1,20 +1,23 @@
 import type { Cursor, Score } from '../types/musicTypes'
 
-function getStaff(score: Score) {
-  return score.systems[0].staves[0]
+function getStaff(score: Score, staffIndex: number) {
+  return score.systems[0]?.staves[staffIndex]
 }
 
 /**
  * Move cursor to end of measure (append insert position).
- * Single-system, single-staff Phase 2.
  */
-export function applySelectMeasure(score: Score, measureIndex: number): Cursor | null {
-  const staff = getStaff(score)
-  const measure = staff.measures[measureIndex]
+export function applySelectMeasure(
+  score: Score,
+  measureIndex: number,
+  staffIndex: number,
+): Cursor | null {
+  const staff = getStaff(score, staffIndex)
+  const measure = staff?.measures[measureIndex]
   if (!measure) return null
   return {
     systemIndex: 0,
-    staffIndex: 0,
+    staffIndex,
     measureIndex,
     noteIndex: measure.notes.length,
   }
@@ -28,7 +31,8 @@ export function applyMoveCursor(
   cursor: Cursor,
   direction: 'left' | 'right',
 ): Cursor {
-  const staff = getStaff(score)
+  const staff = getStaff(score, cursor.staffIndex)
+  if (!staff) return cursor
   const measures = staff.measures
   const mCount = measures.length
 

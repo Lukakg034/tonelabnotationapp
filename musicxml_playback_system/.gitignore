@@ -1,0 +1,5 @@
+node_modules/
+.cursor/
+.vscode/
+testing_screenshots/
+*.log

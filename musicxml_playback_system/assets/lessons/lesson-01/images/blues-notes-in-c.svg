@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">C Blues Scale Diagram</title>
+  <desc id="desc">Placeholder educational diagram for C blues scale notes.</desc>
+  <rect width="1280" height="720" fill="#0f172a" />
+  <rect x="60" y="60" width="1160" height="600" rx="16" fill="#111827" stroke="#334155" />
+  <text x="640" y="240" text-anchor="middle" fill="#e5e7eb" font-family="Inter, Arial, sans-serif" font-size="56" font-weight="700">
+    C Blues Scale
+  </text>
+  <text x="640" y="330" text-anchor="middle" fill="#93c5fd" font-family="Inter, Arial, sans-serif" font-size="40">
+    C Eb F Gb G Bb
+  </text>
+  <text x="640" y="440" text-anchor="middle" fill="#9ca3af" font-family="Inter, Arial, sans-serif" font-size="28">
+    Local placeholder asset
+  </text>
+</svg>

@@ -1,0 +1,171 @@
+{
+  "courseTitle": "Blues — istorija i stilovi",
+  "number": "Lekcija 2",
+  "title": "Urban Blues",
+  "subtitle": "Blues u gradu — kako migracija, vaudeville, snimanje i elektrifikacija menjaju zvuk i temu",
+  "duration": "30 min",
+  "difficulty": "Početni–srednji",
+  "tags": [
+    "urban blues",
+    "city blues",
+    "Great Migration",
+    "vaudeville",
+    "T.O.B.A.",
+    "race records",
+    "classic blues",
+    "električni blues",
+    "jump blues",
+    "W. C. Handy"
+  ],
+  "blocks": [
+    {
+      "type": "callout",
+      "calloutType": "Važno",
+      "text": "Urban blues jeste blues oblikovan gradskim iskustvom afroameričke zajednice u 20. veku: nadomesci i prilike Velike migracije, ali i rasna nejednakost koja ne nestaje samim odlaskom sa plantaže. Muzika se menja — bendovi umesto solo gitare, složeniji aranžmani, sheet music i snimci umesto isključivo juke jointa. Termin se ponekad koristi kao sinonim za Chicago blues ili city blues, ali urban blues obuhvata širi spektar gradskih varijanti (Chicago, Kansas City, Memphis, Texas i dr.)."
+    },
+    {
+      "type": "text",
+      "title": "Od plantaže do grada",
+      "paragraphs": [
+        "Dok folk i country blues pričaju o ruralnom životu — Delti, Piedmontu, Texasu — urban blues nastaje kada se afroameričko stanovništvo masovno seli u gradove. Migracija počinje odmah posle Građanskog rata, ubrzava se oko Prvog i Drugog svetskog rata i menja celokupnu američku kulturu.",
+        "Često je putovanje dvostepeno: prvo seljenje u južni grad (Mobile, Dallas, Memphis), zatim odlazak na sever (Chicago, Detroit, Harlem, Kansas City). U Chicagu se crno stanovništvo posle rata udvostručavalo svake decenije; do 1900. prelazi 100.000. Do 1930. oko polovine crnog stanovništva živi u gradovima — 1890. tri četvrtine su bile na selu.",
+        "Fabrički posao donosi stabilnu zaradu. Gradska publika kupuje note, gramofonske ploče i ulazi u noćne klubove — to je drugačiji ekosistem od subotnje muzike na plantaži. Urban blues zato nije samo „isti blues u gradu“, već muzika prilagođena masovnoj distribuciji i scenskoj produkciji."
+      ],
+      "bullets": [
+        "Great Migration — masovno seljenje sa juga na sever.",
+        "Urban blues = teme grada + drugačija instrumentacija i aranžman.",
+        "Chicago blues je jedna regionalna varijanta, ne ceo urban blues."
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Prva faza: vaudeville i classic blues",
+      "paragraphs": [
+        "Prvi urban blues u enciklopedijskom smislu javlja se na vaudeville sceni. T.O.B.A. (Theater Owners' Booking Association) kreira turnejske krugove kroz gradove juga i srednjeg zapada. Blues ovde postaje teatarski spektakl: pevačice u krznima i nakitu, bend sa duvačima i pianistima, aranžmani inspirisani jazzom.",
+        "Naspram Son Housea koji sam prati sebe na gitari i slobodno skraćuje ili produžuje pesmu, vaudeville blues koristi složene aranžmane za publiku koja ima više izbora zabave. Profesionalni kompozitori pišu materijal; forme se standardizuju.",
+        "W. C. Handy i Tin Pan Alley povezuju vaudeville sa izdavaštvom nota. Pesme poput „Memphis Blues“ i „St. Louis Blues“ — sa urbanim temama — postaju masovni hitovi u sheet music formatu već u ranim 1910-im. Snimanje dolazi usko za tim: Mamie Smith i „Crazy Blues“ (1920) otvaraju blues craze i race records — snimke afroameričkih izvođača za crnu publiku.",
+        "Ova faza urban bluza preklapa se sa classic blues periodom (Bessie Smith, Ma Rainey, Ida Cox): ženski vokal, mali ansambl, 12-taktni blues među drugim formama. To je prva komercijalno sačuvana gradska verzija bluza."
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Tematika: grad kao izvor priče",
+      "paragraphs": [
+        "Urbanizacija menja i poeziju bluza. Pesme izričito govore o migraciji i Jim Crowu — npr. Charles „Cow Cow“ Davenport u „Jim Crow Blues“: umor od segregacije i odlazak ka Chicagu.",
+        "Pošto su mnoge urbane blues pesme 1920-ih i 1930-ih pevale žene, javlja se i drugačiji glas — iskustvo žena koje su napustile porodicu, a u gradu našle nove probleme. Violet Mills (Julia Moody) u „Mad Mama's Blues“ ekstremno izražava bes prema gradskom okruženju.",
+        "Urban blues dakle nije samo „tuga na klupi“ — to su priče o slobodi, poslu, nepravdi, identitetu i konfliktu u novom okruženju. Tekst prati društvenu promenu brže nego ruralni blues, jer grad brže menja svakodnevicu."
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Druga faza: elektrifikacija i postwar blues",
+      "paragraphs": [
+        "Posle Drugog svetskog rata dolazi nova talasna migracija: severne fabrike, mehanizacija pamuka, manje sharecroppinga. Istovremeno Fender i Gibson proizvode električne gitare, basove i pojačala — više volumena, distorzija, bend zvuči u velikim klubovima.",
+        "Muzičari poput Muddy Watersa i Howlin' Wolfa prenose ruralni Delta stil u grad, ali ga pojačavaju i ritam sekcijom. Amplifikacija naglašava timbre i puls Mississippija — urban blues ovde postaje most ka rock 'n' rollu.",
+        "1950-te donose regionalne varijante unutar urbanog spektra: elektrificirani Chicago blues, jump-and-shout rhythm and blues Kansas Cityja, boogie-woogie na jugu. Radio i snimci prelaze rasne barijere — beli tinejdžeri slušaju R&B koji će se zvati rock 'n' roll. Do kraja 1950-ih urban blues postaje međunarodni fenomen, posebno u Engleskoj."
+      ],
+      "bullets": [
+        "WWII + električni instrumenti = bendovski gradski zvuk.",
+        "Muddy Waters, Howlin' Wolf — Delta u urbanom kontekstu.",
+        "1956: Chicago electric, Kansas City jump, južni boogie — sve paralelno.",
+        "Urban blues → globalna popularizacija → britanski blues boom."
+      ]
+    },
+    {
+      "type": "tabs",
+      "title": "Tri ugla gledanja",
+      "tabs": [
+        {
+          "label": "Teorija",
+          "content": [
+            "Urban blues zadržava blues harmoniju (često 12 taktova, AAB tekst), ali aranžman je ključ: duvači, klavijature, ritam sekcija, ponekad više sekcija u pesmi.",
+            "Kansas City blues (1920–30) je hibrid bluza i jazza: riff-ovi, blues shouter (Jimmy Rushing, Big Joe Turner), boogie-woogie klavir (Pete Johnson), Count Basie — preteča jump bluza i ranog rocka.",
+            "Jump blues (1940) — manji ansambl, brz tempo, plesni fokus; Billboard oko 1949 uvodi termin rhythm and blues za deo crne popularne produkcije.",
+            "Chicago blues se ponekad koristi kao sinonim urban/city blues, ali urban blues je širi pojam koji obuhvata i ranu vaudeville fazu i kasnije regionalne varijante."
+          ]
+        },
+        {
+          "label": "Slušanje",
+          "content": [
+            "W. C. Handy — „St. Louis Blues“ / „Memphis Blues“: urbani sheet-music blues, most ka vaudeville publici.",
+            "Mamie Smith — „Crazy Blues“ (1920): početak blues craze i race records.",
+            "Bessie Smith, Ma Rainey: classic urban blues — moćan vokal, bend, scenski spektakl.",
+            "Charles „Cow Cow“ Davenport — „Jim Crow Blues“: migracija kao tema.",
+            "Muddy Waters — „Rollin' Stone“, „Hoochie Coochie Man“: elektrificirani Chicago urban blues.",
+            "Big Joe Turner — „Shake, Rattle and Roll“ (1953): Kansas City jump prelazi u R&B i rock.",
+            "T-Bone Walker (West Coast veza): električna gitara, jazz-blues aranžman — uticaj na B. B. Kinga."
+          ]
+        },
+        {
+          "label": "Vežba",
+          "content": [
+            "Uporedite Son House (solo, akustično) sa Bessie Smith (bend, aranžman) — šta grad menja u produkciji?",
+            "Slušajte Muddy Waters snimak iz 1940-ih/50-ih: identifikujte ulogu ritam sekcije i električne gitare.",
+            "Na instrumentu: svirajte 12-takt blues sa „shell“ voicing-om (3. i 7. stepen) u sporom shuffleu — simulacija urbanog klupskog pratnjа.",
+            "Napišite četiri reda teksta u AAB formi o selidbi u grad — prva dva reda isti, treći zaključuje."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "accordion",
+      "title": "Uski stručni detalji",
+      "items": [
+        {
+          "label": "Urban blues naspram country blues",
+          "content": [
+            "Country blues: solo pevač + gitara/harmonika, fleksibilna forma, ruralni kontekst (juke joint, plantaža).",
+            "Urban blues (rana faza): scenski nastup, ansambl, aranžman, komercijalni kompozitori, standardizovanija forma.",
+            "Urban blues (kasna faza): električni bend, veći klubovi, radio i snimci, regionalni gradski centri.",
+            "Granica nije stroga — Big Bill Broonzy prelazi između Delta i Chicago stila; Memphis Minnie svira i akustično i električno."
+          ]
+        },
+        {
+          "label": "T.O.B.A. i ekonomija urbanog bluza",
+          "content": [
+            "T.O.B.A. povezuje južne i srednje gradove — blues postaje deo šire zabavne industrije (komedija, akrobatika, „jungle scenes“).",
+            "Sheet music + ASCAP (1914) + copyright zakon (1909) čine kompoziciju profitabilnom.",
+            "Race records otkrivaju tržište: Okeh, Columbia, Paramount snimaju classic blues za crnu publiku.",
+            "Velika depresija slabi T.O.B.A. i classic blues, ali gradski blues pronalazi nove puteve kroz radio i kasniju elektrifikaciju."
+          ]
+        },
+        {
+          "label": "Regionalne grane urban bluza (pregled)",
+          "content": [
+            "Chicago: Delta muzičari + električni bend + Chess Records → temelj rock 'n' rolla (Chuck Berry preporučen od Muddy Watersa).",
+            "Kansas City: jazz-blues hibrid, riff, boogie-woogie, Basie; posle 1930-ih apsorbovan u swing i bebop (Charlie Parker).",
+            "Memphis, Detroit, New York: svaki grad razvija sopstvenu scenu — radio, klubovi, producenti.",
+            "West Coast (Los Angeles, Oakland): T-Bone Walker, Charles Brown, jump i club blues — posebna lekcija kasnije."
+          ]
+        },
+        {
+          "label": "Urban blues i rock 'n' roll",
+          "content": [
+            "Amplifikovani bend, istaknut bubanj i ritam sekcija Chicago snimaka postaju model za rock produkciju.",
+            "Jump blues i R&B 1940-ih — brz tempo, ples — direktno hrane rock 'n' roll.",
+            "1950-e: beli tinejdžeri slušaju R&B radio; 1960-e: britanski muzičari vraćaju urban Chicago blues beloj Americi (Clapton, Mayall).",
+            "Urban blues nije „umro“ u 1960-im — transformiše se u soul, funk i blues rock, ali ostaje temelj popularne muzike."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Ključne ličnosti — kratki pregled",
+      "paragraphs": [
+        "W. C. Handy — kompozitor koji urbanizuje blues kroz sheet music i vaudeville hitove. Mamie Smith — „Crazy Blues“ otvara komercijalnu eru. Bessie Smith i Ma Rainey — vrhunac classic urban bluesa na sceni i na ploči.",
+        "Muddy Waters i Howlin' Wolf — Delta u elektrificiranom gradu. Big Joe Turner — Kansas City blues shouter čiji „Shake, Rattle and Roll“ ulazi u R&B i rock kanon. John Hammond — organizator „From Spirituals to Swing“ (1938–1939), predstavio urban blues široj publici.",
+        "Za dalje proučavanje unutar istog poglavlja enciklopedije slede posebni odeljci: Chicago Blues, Kansas City Blues, Jump Blues, West-Coast Blues — svaki kao zasebna lekcija."
+      ]
+    },
+    {
+      "type": "text",
+      "title": "Vežba za kraj",
+      "paragraphs": [
+        "Nacrtajte hronološku liniju urban bluza u tri faze: vaudeville/classic (1900–1930), migracija i snimci (1920–1940), elektrifikacija i regionalni centri (1945–1960). Uz svaku fazu navedite jednog izvođača i jednu karakteristiku zvuka.",
+        "Slušajte jedan classic blues (Bessie Smith) i jedan elektrificirani urban snimak (Muddy Waters). Zapis u dnevnik: instrumentacija, tempo, scenski vs klupski osećaj, tema teksta.",
+        "Grupni zadatak: jedan učenik drži 12-taktnu harmoniju, drugi peva AAB stih o gradu, treći dodaje ritam sekciju (ili simulira duvački riff) — osetite kako aranžman menja blues iz solo u urban formu."
+      ]
+    }
+  ]
+}

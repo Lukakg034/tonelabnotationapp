@@ -1,0 +1,27 @@
+==========================================================================================
+LMS INTEGRATION — see LMS-INTEGRATION.md for the full checklist (Vite, CSS, Supabase, embed API)
+==========================================================================================
+
+Local engine backlog (post-LMS merge):
+- Hairpin / wedge dynamics in playback parser
+- Advanced grace steal-time rules
+- Optional: null-safe DOM guards for content-only embed mode
+
+Callout UX: Phase 1–2 done (gradient border, icon pack, inline SVG paths). Lottie not planned.
+
+==========================================================================================
+
+Historical notes (standalone app):
+
+1. RNA pozicioniranje za jednoglasne primere (measure ne radi) // Working? +
+2. Identicno Y pozicioniranje za pune sifre cetvorozvuka, petozvuka i trozvuka +
+3. MusicXML playback dugmad - sredjivanje state-a.
+4. Playback "Now playing" sredjivanje na desktopu - smanjivanje broja kontrola
+5. "Now playing" float dugme za mobile verziju i dodavanje "hamburger menija" za playback opcije.
+
+Audio & Video playback controls update // DONE
+Score mobile viewport 50dvh // DONE
+RNA mobile portrait offset // DONE
+UI miniPlayer + backToTop alignment // DONE
+
+Playback metronome — in musicxml (future)

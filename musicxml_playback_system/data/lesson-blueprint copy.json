@@ -1,0 +1,138 @@
+{
+  "courseTitle": "Klasična harmonija",
+  "number": "Lekcija 1",
+  "title": "Uvod u klasičnu harmoniju",
+  "subtitle": "Upoznajte glavne stupnjeve i harmonske funkcije",
+  "duration": "25 min",
+  "difficulty": "Početni–srednji",
+  "tags": ["glavni stupnjevi", "harmonijske funkcije", "tonika", "subdominanta", "dominanta", "spajanje akorada", "kadenca"],
+  "blocks": [
+    {
+      "type": "text",
+      "title": "Why Blues Harmony Matters",
+      "paragraphs": [
+        "Klasična harmonija je osnova za sve klasične muzike. U ovoj lekciji, naučićete kako se gradi i kako zvuči klasična harmonija.",
+        "Upoznajte glavne stupnjeve i harmonske funkcije."
+      ],
+      "bullets": [
+        "Slušajte sa stalnim pulzom.",
+        "Brojite 12 bara glasno jednom prije nego što počnete da svirate.",
+        "Primjetite gdje se napetost povećava i riješava."
+      ]
+    },
+    {
+      "type": "image",
+      "src": "./assets/lessons/lesson-01/images/blues-notes-in-c.svg",
+      "alt": "Diagram showing C blues scale notes on staff and keyboard",
+      "caption": "C blues scale overview used as melodic source material."
+    },
+    {
+      "type": "callout",
+      "calloutType": "Važno",
+      "text": "Slušajte pažljivo basovu kretnju između mjera 5 i 8. Ovo je gdje mnogi studenti gube formu."
+    },
+    {
+      "type": "tabs",
+      "title": "Approach Variants",
+      "tabs": [
+        {
+          "label": "Teorija",
+          "content": [
+            "Klasična harmonija balansira ponavljanje i kontrast tako što ponavlja I7 dok strategički uvede IV7 i V7.",
+            "Razmišljaj o fraznim grupama: bars 1-4 uspostavljaju, 5-8 razvijaju, 9-12 riješavaju i resetuju."
+          ]
+        },
+        {
+          "label": "Analysis",
+          "content": [
+            "Pratite guide tone (3rd i 7th) između svakog dominantnog akorda da biste čuli glatko kretanje glasova.",
+            "Povratak na kraju forme stvara napredno kretanje u sledeću frazu."
+          ]
+        },
+        {
+          "label": "Practice",
+          "content": [
+            "Svirajte jednu frazu koristeći samo toniku i subdominantu, a zatim jednu frazu koristeći toniku i dominantu.",
+            "Snimite obe fraze i uporedite da li je smer harmonije jasan."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "accordion",
+      "title": "Duboka analiza",
+      "items": [
+        {
+          "label": "Napomene nastavnika",
+          "content": [
+            "Studenti često brže sviraju bars 9-12. Brojite glasno i održavajte komponovanje rastreseno u ovoj regiji.",
+            "Koristite jedan ritmični uzorak za cijelu frazu pre nego što uvedete sinkopaciju."
+          ]
+        },
+        {
+          "label": "Napredna teorija",
+          "content": [
+            "Tretirajte klasičnu harmoniju kao kontinuitet dominantne funkcije sa momentima lokalne tonike.",
+            "Guide-tone linije između 3rd i 7th su najbrži način da čujete smer harmonije."
+          ]
+        },
+        {
+          "label": "Lista za slušanje",
+          "content": [
+            "Možete li čuti dolazak IV7 u mjestima 5-6 bez gledanja na grafikon?",
+            "Možete li identificirati kada povratak počinje po sluhu?"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "notation",
+      "src": "./assets/lessons/lesson-01/images/twelve-bar-blues-progression.svg",
+      "alt": "Sheet-style diagram for a klasična harmonija",
+      "caption": "Vizuelni primer notacije za klasičnu harmoniju."
+    },
+    {
+      "type": "musicxml",
+      "title": "Veza akorada ii-V-I",
+      "description": "Schema test block for upcoming MusicXML runtime integration.",
+      "file": "./assets/musicxml/musicxml-test-file/Clocks2.musicxml",
+      "fallbackImage": "./assets/lessons/lesson-01/images/twelve-bar-blues-progression.svg",
+      "fallbackAlt": "Fallback notation preview for ii-V-I guide tone etude",
+      "fallbackCaption": "Fallback static notation preview for unsupported devices.",
+      "runtime": {
+        "renderer": "osmd",
+        "audioEngine": "tonejs",
+        "status": "active"
+      }
+    },
+    {
+      "type": "audio",
+      "title": "Primer za slušanje - spor 12-bar groov",
+      "url": "./assets/lessons/lesson-01/audio/listening-example-slow-12-bar-groove.mp3"
+    },
+    {
+      "type": "video",
+      "title": "Demonstracija - Osnove komponovanja",
+      "caption": "Pogledajte promjene glasne voicing i vremenski ritam lijevog prsta.",
+      "url": "./assets/lessons/lesson-01/video/blues-comping-basics.mp4",
+      "poster": "./assets/lessons/lesson-01/video/blues-comping-basics-poster.jpg"
+    },
+    {
+      "type": "divider"
+    },
+    {
+      "type": "text",
+      "title": "Vežba",
+      "paragraphs": [
+        "Svirajte formu u F koristeći shell voicings (3rd i 7th) sa vašim desnim prstom.",
+        "Zatim ponovite dok svirate toniku i subdominantu glasno da biste unutar sebe usvojili smer harmonije."
+      ],
+      "steps": [
+        "Postavite metronom na 70 BPM.",
+        "Svirajte dva chorusa sa blok akordima.",
+        "Svirajte dva chorusa sa samo shell voicings.",
+        "Snimite svoj posljednji chorus i provjerite konzistentnost vremena."
+      ]
+    }
+  ]
+}

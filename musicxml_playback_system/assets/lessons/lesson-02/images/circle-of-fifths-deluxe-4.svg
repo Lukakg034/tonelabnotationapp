@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-labelledby="title desc">
+  <title id="title">Circle of Fifths</title>
+  <desc id="desc">Placeholder circle of fifths style chart for harmony reference.</desc>
+  <rect width="1280" height="720" fill="#0f172a" />
+  <text x="640" y="85" text-anchor="middle" fill="#f8fafc" font-family="Inter, Arial, sans-serif" font-size="44" font-weight="700">
+    Circle of Fifths
+  </text>
+  <circle cx="640" cy="390" r="240" fill="#111827" stroke="#475569" stroke-width="8" />
+  <circle cx="640" cy="390" r="120" fill="#0b1220" stroke="#334155" stroke-width="4" />
+  <g font-family="Inter, Arial, sans-serif" font-size="24" fill="#cbd5e1" text-anchor="middle">
+    <text x="640" y="175">C</text>
+    <text x="760" y="205">G</text>
+    <text x="845" y="290">D</text>
+    <text x="875" y="410">A</text>
+    <text x="840" y="530">E</text>
+    <text x="760" y="615">B</text>
+    <text x="640" y="645">F#</text>
+    <text x="520" y="615">Db</text>
+    <text x="435" y="530">Ab</text>
+    <text x="405" y="410">Eb</text>
+    <text x="440" y="290">Bb</text>
+    <text x="520" y="205">F</text>
+  </g>
+</svg>

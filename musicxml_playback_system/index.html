@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ToneLab - Lesson Page MVP</title>
+    <link rel="stylesheet" href="./styles/main.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to lesson content</a>
+    <div id="readingProgress" class="reading-progress" aria-hidden="true">
+      <div id="readingProgressBar" class="reading-progress__bar"></div>
+    </div>
+
+    <header class="top-nav" role="banner">
+      <div class="top-nav__left">
+        <button id="backButton" class="ghost-button" type="button" aria-label="Go back">
+          Back
+        </button>
+        <div class="brand">
+          <span class="brand__logo" aria-hidden="true">TL</span>
+          <div class="brand__text">
+            <p class="brand__name">ToneLab</p>
+            <p class="brand__course" id="courseTitle">Modern Harmony Essentials</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="top-nav__right">
+        <div class="progress-chip" aria-label="Lesson completion progress">
+          <span id="progressText">0%</span>
+        </div>
+        <label class="visually-hidden" for="themeSelect">Theme</label>
+        <select id="themeSelect" class="theme-select" aria-label="Theme">
+          <option value="system" aria-label="System theme">🖥️</option>
+          <option value="light" aria-label="Light theme">☀️</option>
+          <option value="dark" aria-label="Dark theme">🌙</option>
+        </select>
+        <button id="menuButton" class="ghost-button mobile-only" type="button" aria-expanded="false" aria-controls="lessonSidebar">
+          Menu
+        </button>
+        <button class="profile-button" type="button" aria-label="Open user profile">
+          U
+        </button>
+      </div>
+    </header>
+
+    <div class="layout">
+      <aside id="lessonSidebar" class="sidebar" aria-label="Course and lesson navigation">
+        <div class="sidebar__section">
+          <h2 class="sidebar__heading">Course</h2>
+          <p class="sidebar__title" id="sidebarCourseTitle">Modern Harmony Essentials</p>
+        </div>
+        <div class="sidebar__section">
+          <h3 class="sidebar__subheading" id="moduleTitle">Module</h3>
+          <ul class="lesson-list" id="lessonList" aria-label="Lessons">
+            <li class="lesson-list__item">Loading lessons...</li>
+          </ul>
+          <section class="toc toc--sidebar" aria-labelledby="tocTitle">
+            <h4 id="tocTitle" class="toc__title">Lesson outline</h4>
+            <ul id="lessonToc" class="toc__list">
+              <li class="toc__empty">Sections will appear after lesson loads.</li>
+            </ul>
+          </section>
+        </div>
+      </aside>
+
+      <main id="main-content" class="main-content" tabindex="-1">
+        <article class="lesson">
+          <header class="lesson-header">
+            <p class="lesson-header__number" id="lessonNumber">Lesson 03</p>
+            <h1 class="lesson-header__title" id="lessonTitle">Loading lesson...</h1>
+            <p class="lesson-header__subtitle" id="lessonSubtitle"></p>
+            <div class="lesson-meta">
+              <p><strong>Duration:</strong> <span id="lessonDuration">-</span></p>
+              <p><strong>Difficulty:</strong> <span id="lessonDifficulty">-</span></p>
+            </div>
+            <ul class="tag-list" id="lessonTags" aria-label="Lesson topics"></ul>
+          </header>
+          <section id="lessonContent" class="lesson-content" aria-live="polite"></section>
+        </article>
+      </main>
+    </div>
+
+    <button id="backToTop" class="back-to-top" type="button" aria-label="Back to top">
+      ↑
+    </button>
+
+    <div id="miniPlayerShell" class="mini-player-shell">
+      <button
+        id="miniPlayerDockToggle"
+        class="mini-player-shell__toggle"
+        type="button"
+        aria-controls="miniPlayer"
+        aria-expanded="true"
+        aria-label="Hide mini player"
+      >
+        <span class="mini-player-shell__toggle-icon" aria-hidden="true">×</span>
+      </button>
+      <footer id="miniPlayer" class="mini-player" aria-label="Sticky audio mini player">
+        <div id="miniPlayerBody" class="mini-player__body">
+          <div class="mini-player__meta">
+            <p class="mini-player__label">Now playing</p>
+            <p id="miniPlayerTitle" class="mini-player__title">No active track</p>
+          </div>
+          <button id="miniPlayerToggle" class="ghost-button mini-player__toggle" type="button" disabled aria-label="Play or pause active track">
+            Play
+          </button>
+          <div id="miniPlayerMusicXmlControls" class="mini-player__musicxml-controls" hidden>
+            <button id="miniPlayerMusicXmlPlay" class="ghost-button mini-player__mx-btn" type="button" disabled>
+              Play
+            </button>
+            <button id="miniPlayerMusicXmlPauseResume" class="ghost-button mini-player__mx-btn" type="button" disabled>
+              Pause
+            </button>
+            <button id="miniPlayerMusicXmlStop" class="ghost-button mini-player__mx-btn" type="button" disabled>
+              Stop
+            </button>
+            <label class="mini-player__mx-tempo" for="miniPlayerMusicXmlTempo">Tempo</label>
+            <input id="miniPlayerMusicXmlTempo" class="mini-player__mx-tempo-input" type="range" min="50" max="180" step="1" value="92" disabled />
+            <span id="miniPlayerMusicXmlTempoValue" class="mini-player__mx-tempo-value">92 BPM</span>
+          </div>
+          <div id="miniPlayerProgress" class="mini-player__progress" role="slider" aria-label="Playback progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+            <div id="miniPlayerProgressBar" class="mini-player__progress-bar"></div>
+          </div>
+          <label class="mini-player__volume" for="miniPlayerVolume" aria-label="Volume">
+            <input id="miniPlayerVolume" class="mini-player__volume-input" type="range" min="0" max="100" step="1" value="50" />
+          </label>
+        </div>
+      </footer>
+    </div>
+
+    <div id="lightbox" class="lightbox" hidden>
+      <div id="lightboxOverlay" class="lightbox__overlay" aria-hidden="true"></div>
+      <figure class="lightbox__content" role="dialog" aria-modal="true" aria-label="Expanded lesson image">
+        <button id="lightboxClose" class="ghost-button lightbox__close" type="button" aria-label="Close expanded image">
+          Close
+        </button>
+        <img id="lightboxImage" class="lightbox__image" src="" alt="" />
+        <figcaption id="lightboxCaption" class="lightbox__caption"></figcaption>
+      </figure>
+    </div>
+
+    <script type="module" src="./scripts/app.js"></script>
+  </body>
+</html>

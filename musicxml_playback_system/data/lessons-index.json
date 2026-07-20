@@ -1,0 +1,76 @@
+{
+  "courseTitle": "Modern Harmony Essentials",
+  "moduleTitle": "Module 1",
+  "lessons": [
+    {
+      "id": "lesson-01",
+      "number": "Lesson 01",
+      "title": "Sound and Interval Basics",
+      "path": "./data/lesson-01.json",
+      "completed": true
+    },
+    {
+      "id": "lesson-02",
+      "number": "Lesson 02",
+      "title": "Blues Progression and Turnarounds",
+      "path": "./data/lesson-02.json",
+      "completed": false
+    },
+    {
+      "id": "lesson-03",
+      "number": "Lesson 03",
+      "title": "Kvintakordi glavnih stupnjeva",
+      "path": "./data/lesson-03.json",
+      "completed": false
+    },
+    {
+      "id": "lesson-04",
+      "number": "Lesson 04",
+      "title": "Kvintakordi glavnih stupnjeva",
+      "path": "./data/lesson-03.json",
+      "completed": false
+    },
+    {
+      "id": "lesson-05",
+      "number": "Lesson 05",
+      "title": "Kvintakordi glavnih stupnjeva",
+      "path": "./data/lesson-03.json",
+      "completed": false
+    },
+    {
+      "id": "lesson-06",
+      "number": "Lesson 06",
+      "title": "Kvintakordi glavnih stupnjeva",
+      "path": "./data/lesson-03.json",
+      "completed": false
+    },
+    {
+      "id": "lesson-07",
+      "number": "Lesson 07",
+      "title": "Folk blues - osnove i karakteristike",
+      "path": "./data/folk-blues-osnove-i-karakteristike.json",
+      "completed": false
+    },
+    {
+      "id": "lesson-08",
+      "number": "Lesson 08",
+      "title": "Urban blues",
+      "path": "./data/urban-blues.json",
+      "completed": false
+    },
+    {
+      "id": "lesson-09",
+      "number": "Lesson 09",
+      "title": "Urban blues",
+      "path": "./data/urban-blues-osnove-i-karakteristike.json",
+      "completed": false
+    },
+    {
+      "id": "lesson-10",
+      "number": "Lesson 10",
+      "title": "Urban blues",
+      "path": "./data/urban-blues-osnove-i-karakteristike2.json",
+      "completed": false
+    }
+  ]
+}
